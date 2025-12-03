@@ -1,0 +1,54 @@
+{
+    "podcast": {
+        "id": "bible-in-a-year-malayalam",
+        "title": "The Bible in a Year - Malayalam",
+        "publisher": "Ascension",
+        "rating": 5.0,
+        "ratingCount": 530,
+        "coverArtUrl": "https://via.placeholder.com/120x120/8B4513/FFFFFF?text=Bible+in+a+Year",
+        "description": "Daily Bible reading and reflection with Fr. Daniel Poovannathil in Malayalam"
+    },
+    "episodes": [
+        {
+            "id": "episode-1",
+            "title": "Intro to 'The Early World- പുരാതന ലോകം' | Fr. Daniel Poovannathil",
+            "description": "Welcome to the official start of the Bible in a Year മലയാളം Podcast! We'll begin reading the Bible in the episode \"ദിവസം 1: ആരംഭം\", but before we dive into scripture, two of our team members join Fr. Daniel to lay out the context for the Early World period (Genesis 1-11). They discuss the type of scripture we'll encounter (Hebrew poetry) and how that affects our understanding of the Word. This episode is not part of the 365 day reading plan, but is important to help understand the readings from this period.",
+            "audioUrl": "https://aphid.fireside.fm/d/1437767933/20edeb9d-de21-4e41-b92a-55d72bea1a4c/5cec41b2-84c8-4339-92e4-a961d1249131.mp3",
+            "date": "31 Dec 24",
+            "duration": "",
+            "thumbnailUrl": "https://www.biyindia.com/images/Fr-Daniel.jpg"
+        },
+        {
+            "id": "episode-2",
+            "title": "ദിവസം 1: ആരംഭം",
+            "description": "Bible in a year മലയാളം പോഡ്‌കാസ്റ്റിൻ്റെ ഒന്നാം ദിവസത്തിലേക്ക് ഹാർദ്ദവമായ സ്വാഗതം! ഉല്പത്തി ഒന്നും രണ്ടും അദ്ധ്യായങ്ങളും പത്തൊൻപതാം സങ്കീർത്തനവും വായിച്ചു കൊണ്ട് Fr. Daniel Poovannathil നൊപ്പമുള്ള നമ്മുടെ ഒരു വർഷത്തെ ബൈബിൾ തീർത്ഥാടനം ആരംഭിക്കുന്നു. പ്രപഞ്ചത്തിൻ്റെ ഉത്ഭവവും മനുഷ്യസൃഷ്ടിയും, ദൈവിക പദ്ധതിയിൽ മനുഷ്യനുള്ള സ്ഥാനവും, ത്രിയേക ദൈവത്തിൻ്റെ കൂട്ടായ്മയിലേക്ക് നമ്മെ വിളിക്കുന്നതും ഡാനിയേലച്ചൻ വിശദീകരിക്കുന്നു.",
+            "audioUrl": "https://aphid.fireside.fm/d/1437767933/20edeb9d-de21-4e41-b92a-55d72bea1a4c/a3e74733-6988-4f19-bfda-316c15cc3d2d.mp3",
+            "date": "1 Jan 25",
+            "duration": "",
+            "thumbnailUrl": "https://www.biyindia.com/images/Fr-Daniel.jpg"
+        },
+        {
+            "id": "episode-3",
+            "title": "ദിവസം 2: പതനം",
+            "description": "രണ്ടാം എപ്പിസോഡിൽ, മനുഷ്യ ജീവിതത്തിൽ സാത്താൻ്റെ ഇടപെടലുകളും പാപം മൂലം മനുഷ്യനുണ്ടായ വീഴ്ചയും കഷ്ട നഷ്ടങ്ങളും ഡാനിയേൽ അച്ചൻ വിശദീകരിക്കുന്നു. പാപാവസ്ഥയിൽ നിൽക്കുന്ന മനുഷ്യന് രക്ഷകനെ വാഗ്ദാനം ചെയ്യുന്ന പ്രത്യാശയുടെ സൂചനയും ഇന്നത്തെ വായനയിൽ നമുക്ക് ശ്രവിക്കാം.",
+            "audioUrl": "http://aphid.fireside.fm/d/1437767933/20edeb9d-de21-4e41-b92a-55d72bea1a4c/ad273462-867f-4b77-96bb-36a80a509d5f.mp3",
+            "date": "2 Jan 25",
+            "duration": "",
+            "thumbnailUrl": "https://www.biyindia.com/images/Fr-Daniel.jpg"
+        },
+        {
+            "id": "episode-4",
+            "title": "ദിവസം 3: നോഹയുടെ പെട്ടകം",
+            "description": "ഭൂമിയിൽ മനുഷ്യൻ്റെ ദുഷ്ടത വർധിച്ചത് കണ്ട് കർത്താവിൻ്റെ ഹൃദയം വേദനിച്ചു. ഒരു പ്രളയത്തിലൂടെ മനുഷ്യനെ ഭൂമുഖത്തു നിന്ന് തുടച്ചു മാറ്റാൻ ദൈവം തീരുമാനിക്കുന്നു. നീതിമാനായ നോഹയിലൂടെ പുതിയൊരു ജനതയ്ക്കു രൂപം കൊടുക്കാനുള്ള ദൈവിക പദ്ധതിയുടെ സൂചനയും നാം മൂന്നാം എപ്പിസോഡിൽ ശ്രവിക്കുന്നു.",
+            "audioUrl": "http://aphid.fireside.fm/d/1437767933/20edeb9d-de21-4e41-b92a-55d72bea1a4c/eaf8f9b7-4a4c-4e8a-94af-665a4c04e014.mp3",
+            "date": "3 Jan 25",
+            "duration": "",
+            "thumbnailUrl": "https://www.biyindia.com/images/Fr-Daniel.jpg"
+        }
+    ],
+    "currentlyPlaying": {
+        "title": "",
+        "artist": "The Bible in a Year - Malayalam",
+        "coverArtUrl": "https://via.placeholder.com/50x50/8B4513/FFFFFF?text=Now"
+    }
+}
